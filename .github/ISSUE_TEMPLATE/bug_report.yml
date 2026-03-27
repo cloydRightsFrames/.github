@@ -1,0 +1,22 @@
+name: Bug report
+description: Report a reproducible problem
+title: ""[Bug]: ""
+labels: [bug]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Rights or licensing impact
+      description: Note if third-party code, assets, data, or models are involved.

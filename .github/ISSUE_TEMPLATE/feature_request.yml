@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a feature or enhancement
+title: ""[Feature]: ""
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or goal
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Rights or licensing impact
+      description: Note expected use of third-party code, assets, data, or models.
