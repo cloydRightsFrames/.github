@@ -5,5 +5,3 @@ Report vulnerabilities privately to:
 - charlieloyd2025@gmail.com
 
 Do not open a public issue for an undisclosed security vulnerability.
-
-Rights Frames Intelligence may coordinate disclosure timing and remediation.
